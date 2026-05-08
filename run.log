@@ -1,0 +1,89 @@
+2026-05-08 10:00:00 | INFO | Job started
+2026-05-08 10:00:00 | INFO | Config loaded successfully | seed=42, window=5, version=v1
+2026-05-08 10:00:00 | INFO | Rows loaded: 10000
+2026-05-08 10:00:00 | INFO | Computing rolling mean
+2026-05-08 10:00:00 | INFO | Generating signals
+2026-05-08 10:00:00 | INFO | Job completed successfully
+2026-05-08 10:44:19,439 | INFO | Job started
+2026-05-08 10:44:19,442 | INFO | Config loaded successfully | seed=42, window=5, version=v1
+2026-05-08 10:44:19,489 | ERROR | Job failed: Required column 'close' not found
+Traceback (most recent call last):
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 110, in main
+    df = load_dataset(args.input)
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 76, in load_dataset
+    raise ValueError("Required column 'close' not found")
+ValueError: Required column 'close' not found
+2026-05-08 10:45:57,934 | INFO | Job started
+2026-05-08 10:45:57,938 | INFO | Config loaded successfully | seed=42, window=5, version=v1
+2026-05-08 10:45:57,984 | ERROR | Job failed: Required column 'close' not found
+Traceback (most recent call last):
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 112, in main
+    df = load_dataset(args.input)
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 78, in load_dataset
+    raise ValueError("Required column 'close' not found")
+ValueError: Required column 'close' not found
+2026-05-08 10:46:15,652 | INFO | Job started
+2026-05-08 10:46:15,655 | INFO | Config loaded successfully | seed=42, window=5, version=v1
+2026-05-08 10:46:15,685 | ERROR | Job failed: Required column 'close' not found
+Traceback (most recent call last):
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 112, in main
+    df = load_dataset(args.input)
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 78, in load_dataset
+    raise ValueError("Required column 'close' not found")
+ValueError: Required column 'close' not found
+2026-05-08 10:48:21,469 | INFO | Job started
+2026-05-08 10:48:21,471 | INFO | Config loaded successfully | seed=42, window=5, version=v1
+2026-05-08 10:48:21,476 | ERROR | Job failed: Invalid CSV format: bad delimiter value
+Traceback (most recent call last):
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 69, in load_dataset
+    df = pd.read_csv(input_path, sep=None, engine="python")
+  File "C:\Users\goyal\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\readers.py", line 1026, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\goyal\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\readers.py", line 620, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\goyal\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\readers.py", line 1620, in __init__
+    self._engine = self._make_engine(f, self.engine)
+                   ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+  File "C:\Users\goyal\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\readers.py", line 1898, in _make_engine
+    return mapping[engine](f, **self.options)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\goyal\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\python_parser.py", line 123, in __init__
+    self.data = self._make_reader(f)
+                ~~~~~~~~~~~~~~~~~^^^
+  File "C:\Users\goyal\AppData\Roaming\Python\Python313\site-packages\pandas\io\parsers\python_parser.py", line 225, in _make_reader
+    line_rdr = csv.reader(StringIO(line), dialect=dia)
+ValueError: bad delimiter value
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 119, in main
+    df = load_dataset(args.input)
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 71, in load_dataset
+    raise ValueError(f"Invalid CSV format: {str(e)}")
+ValueError: Invalid CSV format: bad delimiter value
+2026-05-08 10:49:34,083 | INFO | Job started
+2026-05-08 10:49:34,090 | INFO | Config loaded successfully | seed=42, window=5, version=v1
+2026-05-08 10:49:34,175 | ERROR | Job failed: Required column 'close' not found. Available columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+Traceback (most recent call last):
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 119, in main
+    df = load_dataset(args.input)
+  File "C:\Users\goyal\Downloads\mlops_task_submission\run.py", line 80, in load_dataset
+    raise ValueError(
+        f"Required column 'close' not found. Available columns: {df.columns.tolist()}"
+    )
+ValueError: Required column 'close' not found. Available columns: ['timestamp,open,high,low,close,volume_btc,volume_usd']
+2026-05-08 10:50:33,777 | INFO | Job started
+2026-05-08 10:50:33,780 | INFO | Config loaded successfully | seed=42, window=5, version=v1
+2026-05-08 10:50:33,853 | INFO | Rows loaded: 10000
+2026-05-08 10:50:33,886 | INFO | Computing rolling mean
+2026-05-08 10:50:33,893 | INFO | Generating signals
+2026-05-08 10:50:33,897 | INFO | Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 118, 'seed': 42, 'status': 'success'}
+2026-05-08 10:50:33,898 | INFO | Job completed successfully
+2026-05-08 21:49:11,779 | INFO | Job started
+2026-05-08 21:49:11,792 | INFO | Config loaded successfully | seed=42, window=5, version=v1
+2026-05-08 21:49:11,867 | INFO | Rows loaded: 10000
+2026-05-08 21:49:11,890 | INFO | Computing rolling mean
+2026-05-08 21:49:11,896 | INFO | Generating signals
+2026-05-08 21:49:11,899 | INFO | Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4989, 'latency_ms': 118, 'seed': 42, 'status': 'success'}
+2026-05-08 21:49:11,899 | INFO | Job completed successfully
