@@ -78,15 +78,5 @@ docker run --rm mlops-task
 
 ---
 
-## Deployment Suggestion
 
-You can deploy this container easily on:
-
-- Render
-- Railway
-- Hugging Face Spaces (Docker)
-- AWS ECS
-- Google Cloud Run
-
-Recommended quick deployment: Render using Dockerfile.
 
